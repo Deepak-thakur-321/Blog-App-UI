@@ -205,7 +205,7 @@ const Header = ({ darkMode, setDarkMode, setMobileMenuOpen, mobileMenuOpen }) =>
                         : 'hover:bg-gray-100 text-gray-600'
                         }`}
                   >
-                     {mobileMenuOpen ? <X className="w-5 h-5" /> : <FiMenu className="w-5 h-5" />}
+                     {mobileMenuOpen ? <FiX className="w-5 h-5" /> : <FiMenu className="w-5 h-5" />}
                   </button>
                </div>
             </div>
@@ -430,7 +430,7 @@ const BlogPost = ({ darkMode }) => {
                <div className={`flex flex-wrap items-center gap-4 text-sm ${darkMode ? 'text-gray-400' : 'text-gray-600'
                   }`}>
                   <div className="flex items-center space-x-1">
-                     <User className="w-4 h-4" />
+                     <FiUser className="w-4 h-4" />
                      <span className="font-medium">{post.author}</span>
                   </div>
                   <div className="flex items-center space-x-1">
